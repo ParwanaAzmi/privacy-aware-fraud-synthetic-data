@@ -1,0 +1,9 @@
+services:
+  fraudguard:
+    build: .
+    container_name: fraudguard
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./fraud_data.db:/app/fraud_data.db
+    restart: unless-stopped

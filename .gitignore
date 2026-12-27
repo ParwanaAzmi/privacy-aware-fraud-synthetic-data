@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data & Databases (too large / sensitive for GitHub)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+creditcard.csv
+synthetic_fraud_data_*.csv
+fraud_records_*.csv
+
+# Logs
+*.log

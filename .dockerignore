@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.git/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+results_summary.png
+run.bat
+research_paper_section.md
